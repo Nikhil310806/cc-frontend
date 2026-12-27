@@ -6,6 +6,7 @@ import axios from "axios";
 const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || "BACKEND_URL";
 
 function InstitutionRegister() {
+  const navigate = useNavigate();
   const [form, setForm] = useState({
     name: "",
     email: "",
