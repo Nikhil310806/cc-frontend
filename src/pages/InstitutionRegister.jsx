@@ -22,7 +22,7 @@ function InstitutionRegister() {
     try {
       await axios.post(`${BACKEND_URL}/institution/register`, form);
       alert("Registered !!");
-      window.location.href = "/institution-login";
+      navigate("/institution-login");
     } catch {
       alert("Error !!");
     }

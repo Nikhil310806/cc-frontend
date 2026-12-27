@@ -23,7 +23,8 @@ function StudentRegister() {
       await axios.post(`${BACKEND_URL}/register`, form);
 
       alert("Registered Successfully !!");
-      window.location.href = "/login";
+      
+      navigate("/login");
     } catch (err) {
       alert("Registration Failed ❌");
       console.log(err);
